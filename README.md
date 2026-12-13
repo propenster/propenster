@@ -40,7 +40,7 @@
 - [wexygen - A GATK-Based Whole Exome and Whole Genome Sequencing Analysis Toolkit](https://github.com/propenster/wexygen)
 
 ### Python
-- [propenster/codet5p-220m-bio T5-based Language Model finetuned for Bioinformatics, Machine Learning and general coding](https://huggingface.co/propenster/codet5p-220m-bio)
+- [propenster/codet5p-220m-bio T5-based Language Model built for Bioinformatics, Machine Learning and general coding](https://huggingface.co/propenster/codet5p-220m-bio)
 - [small language model (SLM) finetuned for microsoft excel formula generation task](https://huggingface.co/propenster/excel-slm-0.5b)
 - [text2bn - A language model for extracting and standardizing Boolean Gene Regulatory Network Models from any scientific paper or text sources](https://github.com/propenster/text2bn)
 - [bnms2py - a small compiler to compile Boolean and Multistate Networks to interpretable python syntax](https://github.com/propenster/bnms2py)
