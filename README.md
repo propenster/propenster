@@ -29,6 +29,7 @@
 | [Payment.io Landing](https://serene-gates-afd38b.netlify.app/) | https://github.com/propenster/payment-io-landing |
 
 ### Bioinformatics
+- [fft-pro - Using Fast Fourier Transform and DNA biophysical profile signal to call promoters in Eukaryotes - python package](https://github.com/propenster/fft-pro)
 - [Cladescope - A fast, cross-platform desktop viewer for phylogenetic trees of any size](https://github.com/propenster/Cladescope)
 - [PRRSifier - Evolutionary lineage and clade classification for PRRSv1 and PRRSv2](https://github.com/propenster/prrsifier)
 - [swine-flu-tracker -  tracks swine influenza HA strains in the US](https://github.com/propenster/swine-flu-tracker)
@@ -37,6 +38,13 @@
 - [scRNA_lung_covid - GSE171524](https://github.com/propenster/scRNA_lung_covid)
 - [dbprime - a toolkit for finding InDels and developing Molecular markers](https://github.com/propenster/dbprime)
 - [wexygen - A GATK-Based Whole Exome and Whole Genome Sequencing Analysis Toolkit](https://github.com/propenster/wexygen)
+
+### Python
+- [propenster/codet5p-220m-bio T5-based Language Model finetuned for Bioinformatics, Machine Learning and general coding](https://huggingface.co/propenster/codet5p-220m-bio)
+- [small language model (SLM) finetuned for microsoft excel formula generation task](https://huggingface.co/propenster/excel-slm-0.5b)
+- [text2bn - A language model for extracting and standardizing Boolean Gene Regulatory Network Models from any scientific paper or text sources](https://github.com/propenster/text2bn)
+- [bnms2py - a small compiler to compile Boolean and Multistate Networks to interpretable python syntax](https://github.com/propenster/bnms2py)
+- [Early 2023 attempt to finetune Llama for ITIL v4 cert exam](https://github.com/propenster/FineTuneLlama2Hf)
 
 ### C# and .NET
 - [VealFramework - Highly Efficient and lean Web Application Development Framework](https://veal.readthedocs.io/en/latest/)
@@ -48,11 +56,6 @@
 ### Go
 - [Needle is a utility tool that I use to scour through hundreds of log files for particular search terms](https://github.com/propenster/needle)
 - [BioEnv is a virtual environment for bioinformatics exploration, analysis and research](https://github.com/propenster/bioenv)
-
-### Python
-- [text2bn - A language model for extracting and standardizing Boolean Gene Regulatory Network Models from any scientific paper or text sources](https://github.com/propenster/text2bn)
-- [bnms2py - a small compiler to compile Boolean and Multistate Networks to interpretable python syntax](https://github.com/propenster/bnms2py)
-- [Early 2023 attempt to finetune Llama for ITIL v4 cert exam](https://github.com/propenster/FineTuneLlama2Hf)
   
 ### Rust
 - [FQL - a file query language built with love in Rustlang, query files like you would SQL](https://github.com/propenster/fql)
