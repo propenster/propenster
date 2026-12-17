@@ -50,6 +50,7 @@
 - [VealFramework - Highly Efficient and lean Web Application Development Framework](https://veal.readthedocs.io/en/latest/)
 - [TopScript - a functional interpreted programming language implemented in C#](https://github.com/propenster/topscript)
 - [PipenGeneX - is a framework for creating and running Bioinformatic pipeline workflows](https://github.com/propenster/pipengenex)
+- [Clash - A simple to use, efficient, and full-featured Command Line Argument Parser library for C# .NET](https://github.com/propenster/clash)
 - [FakerLib - a C#/.NET Package for generating synthetic data](https://github.com/propenster/Faker.Net)
 - [BioBencher - is a benchmark of bioinformatics and genomic analysis tools particularly MSA, phyllo tools](https://github.com/propenster/biobencher)
 
