@@ -29,6 +29,8 @@
 | [Payment.io Landing](https://serene-gates-afd38b.netlify.app/) | https://github.com/propenster/payment-io-landing |
 
 ### Bioinformatics
+
+- [swine-flu-atlas U.S. Swine Influenza A (HA) phylogenetic dashboard and AI surveillance assistant powered by octoFLU and Nextstrain Augur](https://github.com/propenster/swine-flu-atlas)
 - [SPMS (Swine Pathogen MCP Server) - An MCP server and conversational AI interface between you and 24+ years of PRRSV and Swine Influenza A Virus sequence data (Rust, DuckDB, MAFFT, FastTree/IQ-TREE 2, Nextclade, SvelteKit)](https://github.com/propenster/swine-pathogen-mcp-server)
 - [fft-pro - Using Fast Fourier Transform and DNA biophysical profile signal to call promoters in Eukaryotes - python package](https://github.com/propenster/fft-pro)
 - [Cladescope - A fast, cross-platform desktop viewer for phylogenetic trees of any size](https://github.com/propenster/Cladescope)
